@@ -1,0 +1,60 @@
+@font-face {
+    font-family: mrt;
+    src: url(../font/B\ Yekan_YasDL.com.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(0, 168, 168);
+    font-family: mrt;
+    background-image: url(../pic/news-482.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.form-container {
+    width: 350px;
+    margin: 30% auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+    text-align: right;
+    direction: rtl;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+}
+
+button {
+    background: #e63946;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #d62828;
+}
